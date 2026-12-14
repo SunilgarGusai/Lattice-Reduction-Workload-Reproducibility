@@ -1,0 +1,94 @@
+[
+  {
+    "k": 3,
+    "m": 64,
+    "dimension": 128,
+    "h": 4,
+    "small_orders": [],
+    "top_blocks": 16,
+    "block_budget": 64,
+    "levels": 17,
+    "max_workload": 256,
+    "bitset_checked": true
+  },
+  {
+    "k": 4,
+    "m": 256,
+    "dimension": 512,
+    "h": 16,
+    "small_orders": [
+      4
+    ],
+    "top_blocks": 11,
+    "block_budget": 256,
+    "levels": 241,
+    "max_workload": 3136,
+    "bitset_checked": true
+  },
+  {
+    "k": 5,
+    "m": 1024,
+    "dimension": 2048,
+    "h": 64,
+    "small_orders": [
+      4,
+      16
+    ],
+    "top_blocks": 9,
+    "block_budget": 976,
+    "levels": 3445,
+    "max_workload": 42352,
+    "bitset_checked": true
+  },
+  {
+    "k": 6,
+    "m": 4096,
+    "dimension": 8192,
+    "h": 256,
+    "small_orders": [
+      4,
+      16,
+      64
+    ],
+    "top_blocks": 9,
+    "block_budget": 3984,
+    "levels": 56101,
+    "max_workload": 677296,
+    "bitset_checked": true
+  },
+  {
+    "k": 7,
+    "m": 16384,
+    "dimension": 32768,
+    "h": 1024,
+    "small_orders": [
+      4,
+      16,
+      64,
+      256
+    ],
+    "top_blocks": 9,
+    "block_budget": 16016,
+    "levels": 901605,
+    "max_workload": 10835632,
+    "bitset_checked": true
+  },
+  {
+    "k": 8,
+    "m": 65536,
+    "dimension": 131072,
+    "h": 4096,
+    "small_orders": [
+      4,
+      16,
+      64,
+      256,
+      1024
+    ],
+    "top_blocks": 9,
+    "block_budget": 64144,
+    "levels": 14441701,
+    "max_workload": 173365936,
+    "bitset_checked": false
+  }
+]
