@@ -2,8 +2,10 @@
   ".gitignore": "18bc3ae74fd446c9d6f311a129e4f95aba146f10432f0ccbd8dc1543753dd36c",
   "data/workload_fibres.json": "9bf38cc578fcdba6a220855aa080fe548a4aa416d03d56251d6d3938e584b494",
   "docs/banner.svg": "3c0909ae084c1a12252777940579810f84a534fa35dbd5721f567e675c144465",
-  "README.md": "667da9efa7bdfbe95d89bdc39c7f558578195e328bd4f5925ba650ec9c976032",
+  "README.md": "7eaf03911986ccc07847d7c09f354074c2eed2bb05d422f11f8f5017c6dbd8ad",
   "reproduce.py": "029b533e8e3b650ae130b0f36d5f70360ee159ff6db306fbf866c69bd18a4b08",
+  "reproducibility/exact-mathematical-checks.zip": "0aab18fce7fa0163fc99c50512149c3a7ffcfdac61aaebc2da66ad2654c13c9b",
+  "reproducibility/grouped-empirical-replay.zip": "d8cad4dfedfd9fb5ff9d0ea552faccacb8fa95c701e6d2f87d1313d4234b2d57",
   "requirements.txt": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
   "verify_fibres.py": "b58c391b46688a3dbcddeeb20a284317f7fecdc6d1886a11fc24f847f437e67f"
 }
